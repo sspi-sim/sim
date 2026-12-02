@@ -847,7 +847,7 @@
     </div>
     <div style="display:flex;align-items:center;gap:6px;margin-left:auto;">
       <span id="benchScore" class="dev-ui" style="font-size:10px;font-weight:600;font-variant-numeric:tabular-nums;color:#eeff00;white-space:nowrap;opacity:0.75;"></span>
-      <span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:rgba(255,255,255,0.45);white-space:nowrap;">Field Test Version 1.11</span>
+      <span style="font-size:10px;font-weight:600;letter-spacing:0.06em;color:rgba(255,255,255,0.45);white-space:nowrap;">Field Test Version 1.12</span>
       <select id="qualitySelect">
         <option value="hi-res">Hi-res</option>
         <option value="detailed">Detailed</option>
@@ -979,7 +979,7 @@
             <span class="field-label-electric">Autoscale</span>
           </label>
           <label class="toggle-label" id="innerElecRow">
-            <input type="checkbox" id="innerElecCheckbox" checked>
+            <input type="checkbox" id="innerElecCheckbox" autocomplete="off">
             <span class="field-label-electric">Inner electrons</span>
           </label>
         </div>
@@ -1978,7 +1978,7 @@ const ELEMENT_VALENCE_COLORS = {
 };
 const _INNER_E_COLOR = '#777777';
 // "Inner electrons" checkbox (VISUALS box): when off, nothing drawn in _INNER_E_COLOR is drawn at all
-let showInnerElectrons = true;
+let showInnerElectrons = false;
 const _hiddenGray = col => !showInnerElectrons && col === _INNER_E_COLOR;
 
 function _valenceColorForZ(Z) {
